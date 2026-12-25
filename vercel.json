@@ -2,40 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
-    {
-      "source": "/css/:file*",
-      "destination": "/:file*"
-    },
-    {
-      "source": "/js/:file*",
-      "destination": "/:file*"
-    },
-    {
-      "source": "/logo/:file*",
-      "destination": "/:file*"
-    },
-    {
-      "source": "/amenities/:file*",
-      "destination": "/:file*"
-    },
-    {
-      "source": "/:dir(CEO[^/]*Insider)/:file*",
-      "destination": "/:file*"
-    },
-    {
-      "source": "/:dir(properties[^/]*images)/:file*",
-      "destination": "/:file*"
-    },
-    {
-      "source": "/:dir(estate[^/]*promo[^/]*price)/:file*",
-      "destination": "/:file*"
-    },
-    {
-      "source": "/documents/:file*",
-      "destination": "/:file*"
-    }
-  ],
   "headers": [
     {
       "source": "/(.*)",
