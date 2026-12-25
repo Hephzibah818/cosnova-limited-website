@@ -3416,12 +3416,6 @@ textarea.form-control {
     gap: 1.25rem;
   }
 
-  @media (max-width: 480px) {
-    .amenities-slideshow-container {
-      height: 320px;
-    }
-  }
-
   .search-box {
     grid-template-columns: 1fr;
     padding: 1.25rem;
@@ -3522,5 +3516,11 @@ textarea.form-control {
   .doc-download-btn {
     width: 100%;
     justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .amenities-slideshow-container {
+    height: 320px;
   }
 }

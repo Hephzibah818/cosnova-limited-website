@@ -5,7 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cosnova Limited | Luxury Real Estate Developer in Jabi Abuja, Nigeria</title>
   <meta name="description" content="Cosnova Limited (RC: 8938058) is a premier luxury real estate company based in Jabi, Abuja, Nigeria. Offering verified properties with FCDA C of O and R of O in Guzape 2 and Pyakasa Airport Road.">
-  
+
+  <!-- Open Graph & Social Sharing Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cosnova Limited | Real Estate Investment Advisory">
+  <meta property="og:description" content="Premier luxury real estate developments in Abuja, Nigeria with verified FCDA C of O and R of O titles across Guzape 2, Pyakasa Airport Road, and Katampe Extension.">
+  <meta property="og:image" content="logo/WhatsApp%20Image%202026-08-26%20at%2011.00.39.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cosnova Limited | Real Estate Investment Advisory">
+  <meta name="twitter:description" content="Verified luxury residential estates in Abuja, Nigeria. Flexible 40% minimum initial deposit installment plans.">
+  <meta name="theme-color" content="#0B0C0E">
+
   <!-- Favicon / Web App Icon -->
   <link rel="icon" type="image/jpeg" href="logo/WhatsApp Image 2026-08-26 at 11.00.39.jpeg">
 
@@ -664,17 +674,21 @@
         <button class="filter-tab-btn" data-filter="hampstead-estate">HampStead Estate (Guzape 2)</button>
       </div>
 
-      <!-- Properties 3-Column Grid -->
+      <!-- Properties 3-Column Grid (Clean, Clickable Cards Inside Boxes) -->
       <div class="properties-grid">
         
         <!-- Property 1: Dynamic Boulevard -->
-        <div class="property-card" data-estate="dynamic-boulevard">
-          <div class="property-media">
-            <img src="properties images/dynamic boulevard .jpeg" alt="Dynamic Boulevard Guzape 2" class="property-img">
-            <span class="property-badge-title">FCDA C of O</span>
-            <button class="property-flyer-btn" data-action="view-flyer" data-estate="dynamic-boulevard">
-              <i class="fa-solid fa-expand"></i> View Flyer
-            </button>
+        <div class="property-card" data-estate="dynamic-boulevard" data-action="view-flyer" role="region" aria-label="Dynamic Boulevard Property Card" title="Click anywhere on card to view full flyer">
+          <div class="property-card-thumb-wrap">
+            <div class="property-thumb-box">
+              <img src="properties images/dynamic boulevard .jpeg" alt="Dynamic Boulevard Thumbnail" class="property-thumb-img">
+              <div class="property-thumb-gradient"></div>
+              <span class="property-badge-title"><i class="fa-solid fa-shield-halved"></i> FCDA C of O</span>
+              <span class="property-badge-flyer-tag"><i class="fa-solid fa-file-image"></i> Official Flyer</span>
+              <div class="property-thumb-overlay">
+                <span class="property-thumb-pill"><i class="fa-solid fa-expand"></i> View Flyer</span>
+              </div>
+            </div>
           </div>
           <div class="property-body">
             <div class="property-location">
@@ -696,21 +710,33 @@
               </div>
               <span class="rc-tag">RC:8938058</span>
             </div>
-            <div class="property-action-row">
-              <a href="#dynamic-boulevard" class="btn btn-black btn-sm">Full Specs</a>
-              <button class="btn btn-gold btn-sm" data-action="book-inspection" data-estate="dynamic-boulevard">Inspection</button>
+            <div class="property-cta-stack">
+              <button type="button" class="btn btn-gold btn-block property-flyer-btn-main" data-action="view-flyer" data-estate="dynamic-boulevard" title="View Dynamic Boulevard Flyer">
+                <i class="fa-solid fa-file-lines"></i> View Property Details
+              </button>
+              <div class="property-click-hint">
+                <i class="fa-solid fa-circle-info"></i> Click card or button to view flyer popup
+              </div>
+              <div class="property-action-row">
+                <a href="#dynamic-boulevard" class="btn btn-black btn-sm">Full Specs</a>
+                <button type="button" class="btn btn-outline-dark btn-sm" data-action="book-inspection" data-estate="dynamic-boulevard">Inspection</button>
+              </div>
             </div>
           </div>
         </div>
 
         <!-- Property 2: Cosnova-Elite City -->
-        <div class="property-card" data-estate="elite-city">
-          <div class="property-media">
-            <img src="properties images/elite city .jpeg" alt="Cosnova-Elite City Pyakasa Airport Road" class="property-img">
-            <span class="property-badge-title">FCDA C of O</span>
-            <button class="property-flyer-btn" data-action="view-flyer" data-estate="elite-city">
-              <i class="fa-solid fa-expand"></i> View Flyer
-            </button>
+        <div class="property-card" data-estate="elite-city" data-action="view-flyer" role="region" aria-label="Cosnova-Elite City Property Card" title="Click anywhere on card to view full flyer">
+          <div class="property-card-thumb-wrap">
+            <div class="property-thumb-box">
+              <img src="properties images/elite city .jpeg" alt="Cosnova-Elite City Thumbnail" class="property-thumb-img">
+              <div class="property-thumb-gradient"></div>
+              <span class="property-badge-title"><i class="fa-solid fa-shield-halved"></i> FCDA C of O</span>
+              <span class="property-badge-flyer-tag"><i class="fa-solid fa-file-image"></i> Official Flyer</span>
+              <div class="property-thumb-overlay">
+                <span class="property-thumb-pill"><i class="fa-solid fa-expand"></i> View Flyer</span>
+              </div>
+            </div>
           </div>
           <div class="property-body">
             <div class="property-location">
@@ -732,21 +758,33 @@
               </div>
               <span class="rc-tag">RC:8938058</span>
             </div>
-            <div class="property-action-row">
-              <a href="#elite-city" class="btn btn-black btn-sm">Full Specs</a>
-              <button class="btn btn-gold btn-sm" data-action="book-inspection" data-estate="elite-city">Inspection</button>
+            <div class="property-cta-stack">
+              <button type="button" class="btn btn-gold btn-block property-flyer-btn-main" data-action="view-flyer" data-estate="elite-city" title="View Cosnova-Elite City Flyer">
+                <i class="fa-solid fa-file-lines"></i> View Property Details
+              </button>
+              <div class="property-click-hint">
+                <i class="fa-solid fa-circle-info"></i> Click card or button to view flyer popup
+              </div>
+              <div class="property-action-row">
+                <a href="#elite-city" class="btn btn-black btn-sm">Full Specs</a>
+                <button type="button" class="btn btn-outline-dark btn-sm" data-action="book-inspection" data-estate="elite-city">Inspection</button>
+              </div>
             </div>
           </div>
         </div>
 
         <!-- Property 3: HampStead Estate -->
-        <div class="property-card" data-estate="hampstead-estate">
-          <div class="property-media">
-            <img src="properties images/hampstead estate .jpeg" alt="HampStead Estate Guzape 2" class="property-img">
-            <span class="property-badge-title">FCDA R of O</span>
-            <button class="property-flyer-btn" data-action="view-flyer" data-estate="hampstead-estate">
-              <i class="fa-solid fa-expand"></i> View Flyer
-            </button>
+        <div class="property-card" data-estate="hampstead-estate" data-action="view-flyer" role="region" aria-label="HampStead Estate Property Card" title="Click anywhere on card to view full flyer">
+          <div class="property-card-thumb-wrap">
+            <div class="property-thumb-box">
+              <img src="properties images/hampstead estate .jpeg" alt="HampStead Estate Thumbnail" class="property-thumb-img">
+              <div class="property-thumb-gradient"></div>
+              <span class="property-badge-title"><i class="fa-solid fa-shield-halved"></i> FCDA R of O</span>
+              <span class="property-badge-flyer-tag"><i class="fa-solid fa-file-image"></i> Official Flyer</span>
+              <div class="property-thumb-overlay">
+                <span class="property-thumb-pill"><i class="fa-solid fa-expand"></i> View Flyer</span>
+              </div>
+            </div>
           </div>
           <div class="property-body">
             <div class="property-location">
@@ -768,9 +806,17 @@
               </div>
               <span class="rc-tag">RC:8938058</span>
             </div>
-            <div class="property-action-row">
-              <a href="#hampstead-estate" class="btn btn-black btn-sm">Full Specs</a>
-              <button class="btn btn-gold btn-sm" data-action="book-inspection" data-estate="hampstead-estate">Inspection</button>
+            <div class="property-cta-stack">
+              <button type="button" class="btn btn-gold btn-block property-flyer-btn-main" data-action="view-flyer" data-estate="hampstead-estate" title="View HampStead Estate Flyer">
+                <i class="fa-solid fa-file-lines"></i> View Property Details
+              </button>
+              <div class="property-click-hint">
+                <i class="fa-solid fa-circle-info"></i> Click card or button to view flyer popup
+              </div>
+              <div class="property-action-row">
+                <a href="#hampstead-estate" class="btn btn-black btn-sm">Full Specs</a>
+                <button type="button" class="btn btn-outline-dark btn-sm" data-action="book-inspection" data-estate="hampstead-estate">Inspection</button>
+              </div>
             </div>
           </div>
         </div>
@@ -1065,12 +1111,32 @@
   <section class="estate-showcase-section light-theme" id="dynamic-boulevard">
     <div class="container">
       <div class="estate-showcase-grid">
-        <!-- Interactive Flyer Preview -->
-        <div class="estate-flyer-card" data-action="view-flyer" data-estate="dynamic-boulevard">
-          <img src="properties images/dynamic boulevard .jpeg" alt="Dynamic Boulevard Guzape 2 Official Flyer" class="estate-flyer-img">
-          <div class="flyer-hover-overlay">
-            <i class="fa-solid fa-magnifying-glass-plus" style="font-size: 2.5rem; color: var(--color-gold-hover);"></i>
-            <span style="font-weight: 600; font-size: 1.05rem;">Click to Inspect High-Res Flyer</span>
+        <!-- Property Flyer Card Box -->
+        <div class="estate-flyer-box" data-action="view-flyer" data-estate="dynamic-boulevard">
+          <div class="flyer-box-top">
+            <span class="flyer-box-tag"><i class="fa-solid fa-file-lines gold-accent"></i> Official Flyer</span>
+            <span class="flyer-box-badge">FCDA C of O</span>
+          </div>
+          
+          <div class="flyer-box-media">
+            <img src="properties images/dynamic boulevard .jpeg" alt="Dynamic Boulevard Official Flyer" class="flyer-box-thumb">
+            <div class="flyer-box-thumb-overlay">
+              <span class="flyer-box-zoom-pill"><i class="fa-solid fa-expand"></i> View Flyer</span>
+            </div>
+          </div>
+
+          <div class="flyer-box-body">
+            <h3 class="flyer-box-title">Dynamic Boulevard</h3>
+            <p class="flyer-box-location"><i class="fa-solid fa-location-dot gold-accent"></i> Adjacent Gilmor yard, Guzape 2, Abuja</p>
+            <p class="flyer-box-caption">
+              Developer architectural blueprint, approved floor layout, plot dimensions, and certified developer pricing.
+            </p>
+            <button type="button" class="btn btn-gold btn-block flyer-box-trigger" data-action="view-flyer" data-estate="dynamic-boulevard">
+              <i class="fa-solid fa-file-image"></i> View Property Details
+            </button>
+            <div class="flyer-box-hint">
+              <i class="fa-solid fa-circle-info"></i> Click card or button to view full flyer popup
+            </div>
           </div>
         </div>
 
@@ -1147,7 +1213,7 @@
               <i class="fa-solid fa-calendar-check"></i> Schedule Site Inspection
             </button>
             <button class="btn btn-black" data-action="view-flyer" data-estate="dynamic-boulevard">
-              <i class="fa-solid fa-file-image"></i> View Full Flyer
+              <i class="fa-solid fa-file-image"></i> View Property Details
             </button>
           </div>
         </div>
@@ -1234,17 +1300,37 @@
               <i class="fa-solid fa-calendar-check"></i> Schedule Site Inspection
             </button>
             <button class="btn btn-outline-gold" data-action="view-flyer" data-estate="elite-city">
-              <i class="fa-solid fa-file-image"></i> View Full Flyer
+              <i class="fa-solid fa-file-image"></i> View Property Details
             </button>
           </div>
         </div>
 
-        <!-- Interactive Flyer Preview -->
-        <div class="estate-flyer-card" data-action="view-flyer" data-estate="elite-city">
-          <img src="properties images/elite city .jpeg" alt="Cosnova-Elite City Pyakasa Official Flyer" class="estate-flyer-img">
-          <div class="flyer-hover-overlay">
-            <i class="fa-solid fa-magnifying-glass-plus" style="font-size: 2.5rem; color: var(--color-gold-hover);"></i>
-            <span style="font-weight: 600; font-size: 1.05rem;">Click to Inspect High-Res Flyer</span>
+        <!-- Property Flyer Card Box -->
+        <div class="estate-flyer-box" data-action="view-flyer" data-estate="elite-city">
+          <div class="flyer-box-top">
+            <span class="flyer-box-tag"><i class="fa-solid fa-file-lines gold-accent"></i> Official Flyer</span>
+            <span class="flyer-box-badge">FCDA C of O</span>
+          </div>
+          
+          <div class="flyer-box-media">
+            <img src="properties images/elite city .jpeg" alt="Cosnova-Elite City Official Flyer" class="flyer-box-thumb">
+            <div class="flyer-box-thumb-overlay">
+              <span class="flyer-box-zoom-pill"><i class="fa-solid fa-expand"></i> View Flyer</span>
+            </div>
+          </div>
+
+          <div class="flyer-box-body">
+            <h3 class="flyer-box-title">Cosnova-Elite City</h3>
+            <p class="flyer-box-location"><i class="fa-solid fa-location-dot gold-accent"></i> Pyakasa, Airport Road (Near City Walk)</p>
+            <p class="flyer-box-caption">
+              Master-planned layout, architectural specs, 4 & 5-bed duplexes, bulk flat plans and verified developer pricing.
+            </p>
+            <button type="button" class="btn btn-gold btn-block flyer-box-trigger" data-action="view-flyer" data-estate="elite-city">
+              <i class="fa-solid fa-file-image"></i> View Property Details
+            </button>
+            <div class="flyer-box-hint">
+              <i class="fa-solid fa-circle-info"></i> Click card or button to view full flyer popup
+            </div>
           </div>
         </div>
       </div>
@@ -1257,12 +1343,32 @@
   <section class="estate-showcase-section light-theme" id="hampstead-estate">
     <div class="container">
       <div class="estate-showcase-grid">
-        <!-- Interactive Flyer Preview -->
-        <div class="estate-flyer-card" data-action="view-flyer" data-estate="hampstead-estate">
-          <img src="properties images/hampstead estate .jpeg" alt="HampStead Estate Official Flyer" class="estate-flyer-img">
-          <div class="flyer-hover-overlay">
-            <i class="fa-solid fa-magnifying-glass-plus" style="font-size: 2.5rem; color: var(--color-gold-hover);"></i>
-            <span style="font-weight: 600; font-size: 1.05rem;">Click to Inspect High-Res Flyer</span>
+        <!-- Property Flyer Card Box -->
+        <div class="estate-flyer-box" data-action="view-flyer" data-estate="hampstead-estate">
+          <div class="flyer-box-top">
+            <span class="flyer-box-tag"><i class="fa-solid fa-file-lines gold-accent"></i> Official Flyer</span>
+            <span class="flyer-box-badge">FCDA R of O</span>
+          </div>
+          
+          <div class="flyer-box-media">
+            <img src="properties images/hampstead estate .jpeg" alt="HampStead Estate Official Flyer" class="flyer-box-thumb">
+            <div class="flyer-box-thumb-overlay">
+              <span class="flyer-box-zoom-pill"><i class="fa-solid fa-expand"></i> View Flyer</span>
+            </div>
+          </div>
+
+          <div class="flyer-box-body">
+            <h3 class="flyer-box-title">HampStead Estate</h3>
+            <p class="flyer-box-location"><i class="fa-solid fa-location-dot gold-accent"></i> Guzape 2, Beside Gilmor yard, Abuja</p>
+            <p class="flyer-box-caption">
+              Prestige hill-view architectural blueprints, detached & terrace floor plans, plot sizes and official developer pricing.
+            </p>
+            <button type="button" class="btn btn-gold btn-block flyer-box-trigger" data-action="view-flyer" data-estate="hampstead-estate">
+              <i class="fa-solid fa-file-image"></i> View Property Details
+            </button>
+            <div class="flyer-box-hint">
+              <i class="fa-solid fa-circle-info"></i> Click card or button to view full flyer popup
+            </div>
           </div>
         </div>
 
@@ -1329,7 +1435,7 @@
               <i class="fa-solid fa-calendar-check"></i> Schedule Site Inspection
             </button>
             <button class="btn btn-black" data-action="view-flyer" data-estate="hampstead-estate">
-              <i class="fa-solid fa-file-image"></i> View Full Flyer
+              <i class="fa-solid fa-file-image"></i> View Property Details
             </button>
           </div>
         </div>
@@ -1437,9 +1543,9 @@
         <div class="section-badge">
           <i class="fa-solid fa-calculator gold-accent"></i> Flexible Financing Planner
         </div>
-        <h2 class="section-title">Developer Installment & Mortgage Planner</h2>
+        <h2 class="section-title">Developer Installment &amp; Mortgage Planner</h2>
         <p class="section-subtitle">
-          Calculate your initial down payment and structured installment plan for any unit across our estates, based strictly on authentic flyer prices.
+          Calculate your structured installment plan for any unit across our estates, based strictly on authentic flyer prices with our required minimum <strong>40% initial deposit</strong>.
         </p>
       </div>
 
@@ -1455,6 +1561,7 @@
                 <option value="dynamic-boulevard">Dynamic Boulevard (Guzape 2 &bull; FCDA C of O)</option>
                 <option value="elite-city">Cosnova-Elite City (Pyakasa &bull; FCDA C of O)</option>
                 <option value="hampstead-estate">HampStead Estate (Guzape 2 &bull; FCDA R of O)</option>
+                <option value="everstead-katampe">Everstead Estate II (Katampe Extension)</option>
               </select>
             </div>
 
@@ -1471,14 +1578,14 @@
             <!-- Down Payment Slider -->
             <div class="calc-field-group">
               <div class="calc-label-row">
-                <label class="calc-label">3. Initial Deposit Percentage</label>
-                <span id="calcDepositVal" style="font-weight: 700; color: var(--color-gold-deep); font-size: 1.1rem;">30%</span>
+                <label class="calc-label">3. Initial Deposit Percentage (Min. 40%)</label>
+                <span id="calcDepositVal" style="font-weight: 700; color: var(--color-gold-deep); font-size: 1.1rem;">40%</span>
               </div>
-              <input type="range" id="calcDepositRange" min="10" max="80" step="5" value="30" class="calc-slider">
+              <input type="range" id="calcDepositRange" min="40" max="80" step="5" value="40" class="calc-slider">
               <div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: #9CA3AF;">
-                <span>10% (Minimum)</span>
-                <span>30% (Standard)</span>
+                <span>40% (Minimum Deposit)</span>
                 <span>50%</span>
+                <span>65%</span>
                 <span>80%</span>
               </div>
             </div>
@@ -1505,7 +1612,7 @@
             </div>
 
             <div class="calc-breakdown-row">
-              <span style="color: #9CA3AF;">Initial Deposit:</span>
+              <span style="color: #9CA3AF;">Initial Deposit (Min. 40%):</span>
               <span id="calcDisplayDeposit">₦0</span>
             </div>
 
@@ -1520,9 +1627,13 @@
             </div>
 
             <div style="margin-top: 1rem;">
-              <button class="btn btn-gold" style="width: 100%;" data-action="book-inspection">
+              <button class="btn btn-gold" style="width: 100%;" id="lockPaymentPlanBtn">
                 <i class="fa-solid fa-file-invoice"></i> Lock In Payment Plan
               </button>
+            </div>
+
+            <div style="margin-top: 0.85rem; padding: 0.65rem 0.9rem; background: rgba(197, 160, 89, 0.1); border: 1px solid var(--color-gold-border); border-radius: var(--radius-sm); font-size: 0.78rem; color: var(--color-gold-light); text-align: center;">
+              <i class="fa-solid fa-circle-check gold-accent"></i> Minimum initial payment across all Cosnova estates is strictly <strong>40%</strong>.
             </div>
           </div>
         </div>
@@ -1895,24 +2006,38 @@
   </footer>
 
   <!-- ==========================================================================
-       MODAL 1: HIGH RESOLUTION FLYER LIGHTBOX
+       MODAL 1: HIGH RESOLUTION FLYER LIGHTBOX / DETAIL POPUP
        ========================================================================== -->
-  <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true">
-    <div class="modal-content-card" style="max-width: 780px;">
-      <button class="modal-close-btn" id="lightboxClose" aria-label="Close Lightbox">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
+  <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-content-card lightbox-card" style="max-width: 860px;">
+      <div class="lightbox-header">
+        <div class="lightbox-header-info">
+          <span class="lightbox-header-tag"><i class="fa-solid fa-file-image gold-accent"></i> Official Estate Flyer</span>
+          <h4 id="lightboxTitle" class="lightbox-modal-title">Estate Flyer</h4>
+          <span id="lightboxDoc" class="lightbox-modal-doc">FCDA Title</span>
+        </div>
+        <button class="modal-close-btn" id="lightboxClose" aria-label="Close Lightbox" title="Close and return to properties">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
       <div class="lightbox-body">
-        <img src="" alt="Estate Flyer" id="lightboxImg" class="lightbox-img">
+        <div class="lightbox-img-wrapper">
+          <img src="" alt="Estate Flyer" id="lightboxImg" class="lightbox-img">
+        </div>
         <div class="lightbox-footer">
-          <div>
-            <h4 id="lightboxTitle" style="font-family: var(--font-heading); font-size: 1.2rem; color: #fff;">Estate Flyer</h4>
-            <span id="lightboxDoc" style="font-size: 0.8rem; color: var(--color-gold-hover);">FCDA Title</span>
+          <div class="lightbox-footer-notes">
+            <i class="fa-solid fa-circle-check gold-accent"></i> Authentic developer flyer &bull; Cosnova Limited (RC: 8938058)
           </div>
-          <div>
-            <a href="" id="lightboxDownloadBtn" download class="btn btn-outline-gold btn-sm">
+          <div class="lightbox-actions-group">
+            <a href="" id="lightboxDownloadBtn" download class="btn btn-outline-gold btn-sm" title="Save flyer to device">
               <i class="fa-solid fa-download"></i> Save Flyer
             </a>
+            <button type="button" class="btn btn-gold btn-sm" id="lightboxBookInspectionBtn" title="Book site inspection for this property">
+              <i class="fa-regular fa-calendar-check"></i> Book Inspection
+            </button>
+            <button type="button" class="btn btn-white btn-sm" id="lightboxCloseFooter" title="Close modal and return to website">
+              <i class="fa-solid fa-xmark"></i> Close &amp; Return
+            </button>
           </div>
         </div>
       </div>
